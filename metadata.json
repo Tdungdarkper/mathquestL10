@@ -1,0 +1,6 @@
+{
+  "name": "Math Boss Arena 10 — Đấu Trường Boss Toán 10",
+  "description": "Game nhập vai đánh Boss ôn thi cuối Học kì 1 môn Toán lớp 10 (SGK Kết nối tri thức với cuộc sống) với KaTeX, hệ thống Combo, Boss Rush và Đối kháng 1v1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
